@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <defs>
+    <linearGradient id="cbg-ankle-supports" x1="0" y1="0" x2="400" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAF6FC"/>
+      <stop offset="100%" stop-color="#F5FAFD"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="320" fill="url(#cbg-ankle-supports)"/>
+  <circle cx="200" cy="160" r="105" fill="#FFFFFF" fill-opacity="0.85"/>
+  <path d="M165 85h65v105l42 26c10 6 12 24-4 28H150c-12 0-18-10-16-24l31-135z" fill="#073B65"/><path d="M154 178h88" stroke="#32A9D9" stroke-width="14" stroke-linecap="round"/>
+</svg>

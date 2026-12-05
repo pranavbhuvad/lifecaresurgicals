@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <defs>
+    <linearGradient id="cbg-orthopedic-supports" x1="0" y1="0" x2="400" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAF6FC"/>
+      <stop offset="100%" stop-color="#F5FAFD"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="320" fill="url(#cbg-orthopedic-supports)"/>
+  <circle cx="200" cy="160" r="105" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="145" y="85" width="110" height="170" rx="28" fill="#073B65"/><rect x="160" y="125" width="80" height="24" rx="12" fill="#32A9D9"/><rect x="160" y="175" width="80" height="24" rx="12" fill="#087EB8"/>
+</svg>

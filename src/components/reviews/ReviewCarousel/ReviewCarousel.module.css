@@ -1,0 +1,75 @@
+.root {
+  width: 100%;
+}
+
+.desktopGrid {
+  display: none;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.mobileCarousel {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.slideViewport {
+  width: 100%;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.navBtn {
+  width: 2.375rem;
+  height: 2.375rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border-color);
+  background-color: var(--white);
+  color: var(--primary-blue);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.navBtn:hover {
+  background-color: var(--light-blue);
+  border-color: var(--medical-blue);
+}
+
+.dots {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  border: none;
+  padding: 0;
+  background-color: var(--border-color);
+  transition: var(--transition);
+}
+
+.dotActive {
+  width: 1.5rem;
+  background-color: var(--medical-blue);
+}
+
+@media (min-width: 768px) {
+  .desktopGrid {
+    display: grid;
+  }
+
+  .mobileCarousel {
+    display: none;
+  }
+}

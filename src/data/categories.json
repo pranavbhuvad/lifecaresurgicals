@@ -1,0 +1,102 @@
+[
+  {
+    "id": "cat-mobility-aids",
+    "slug": "mobility-aids",
+    "name": "Mobility Aids",
+    "description": "Wheelchairs, walkers, crutches, and walking sticks for safe daily movement.",
+    "imageUrl": "/images/categories/mobility-aids.png",
+    "parentId": null,
+    "displayOrder": 1,
+    "isActive": true
+  },
+  {
+    "id": "cat-orthopedic-supports",
+    "slug": "orthopedic-supports",
+    "name": "Orthopedic Supports",
+    "description": "Clinical-grade braces, splints, and compression supports for recovery.",
+    "imageUrl": "/images/categories/orthopedic-supports.png",
+    "parentId": null,
+    "displayOrder": 2,
+    "isActive": true
+  },
+  {
+    "id": "cat-adult-hygiene",
+    "slug": "adult-hygiene",
+    "name": "Adult Hygiene",
+    "description": "Adult diapers, underpads, and patient-care hygiene essentials.",
+    "imageUrl": "/images/categories/adult-hygiene.png",
+    "parentId": null,
+    "displayOrder": 3,
+    "isActive": true
+  },
+  {
+    "id": "cat-medical-equipment",
+    "slug": "medical-equipment",
+    "name": "Medical Equipment",
+    "description": "BP monitors, pulse oximeters, nebulizers, and diagnostic devices.",
+    "imageUrl": "/images/categories/medical-equipment.png",
+    "parentId": null,
+    "displayOrder": 4,
+    "isActive": true
+  },
+  {
+    "id": "cat-knee-supports",
+    "slug": "knee-supports",
+    "name": "Knee Supports",
+    "description": "Hinged knee braces, patellar caps, and stabilizers for joint relief.",
+    "imageUrl": "/images/categories/knee-supports.png",
+    "parentId": null,
+    "displayOrder": 5,
+    "isActive": true
+  },
+  {
+    "id": "cat-back-support-belts",
+    "slug": "back-support-belts",
+    "name": "Back Support Belts",
+    "description": "Lumbo-sacral belts and posture braces for lower back stability.",
+    "imageUrl": "/images/categories/back-support-belts.png",
+    "parentId": null,
+    "displayOrder": 6,
+    "isActive": true
+  },
+  {
+    "id": "cat-cervical-collars",
+    "slug": "cervical-collars",
+    "name": "Cervical Collars",
+    "description": "Soft and contoured cervical collars for gentle neck immobilization.",
+    "imageUrl": "/images/categories/cervical-collars.png",
+    "parentId": null,
+    "displayOrder": 7,
+    "isActive": true
+  },
+  {
+    "id": "cat-wrist-supports",
+    "slug": "wrist-supports",
+    "name": "Wrist Supports",
+    "description": "Wrist splints, thumb spicas, and forearm braces for injury recovery.",
+    "imageUrl": "/images/categories/wrist-supports.png",
+    "parentId": null,
+    "displayOrder": 8,
+    "isActive": true
+  },
+  {
+    "id": "cat-ankle-supports",
+    "slug": "ankle-supports",
+    "name": "Ankle Supports",
+    "description": "Adjustable ankle binders, stirrup splints, and foot support sleeves.",
+    "imageUrl": "/images/categories/ankle-supports.png",
+    "parentId": null,
+    "displayOrder": 9,
+    "isActive": true
+  },
+  {
+    "id": "cat-surgical-accessories",
+    "slug": "surgical-accessories",
+    "name": "Surgical Accessories",
+    "description": "Surgical gloves, dressings, bandages, and clinical consumables.",
+    "imageUrl": "/images/categories/surgical-accessories.png",
+    "parentId": null,
+    "displayOrder": 10,
+    "isActive": true
+  }
+]

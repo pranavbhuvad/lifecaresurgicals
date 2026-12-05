@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAF6FC"/>
+      <stop offset="60%" stop-color="#D4ECF9"/>
+      <stop offset="100%" stop-color="#F5FAFD"/>
+    </linearGradient>
+    <linearGradient id="scrubs" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#087EB8"/>
+      <stop offset="100%" stop-color="#073B65"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="620" cy="180" r="140" fill="#32A9D9" fill-opacity="0.14"/>
+  <circle cx="180" cy="640" r="160" fill="#087EB8" fill-opacity="0.1"/>
+  <!-- Window / Clinic Backdrop -->
+  <rect x="70" y="90" width="660" height="520" rx="32" fill="#FFFFFF" fill-opacity="0.72" stroke="#E2EAF0" stroke-width="2"/>
+  <rect x="115" y="135" width="180" height="220" rx="20" fill="#EAF6FC"/>
+  <path d="M205 190v70M170 225h70" stroke="#087EB8" stroke-width="14" stroke-linecap="round"/>
+  <!-- Healthcare Professional -->
+  <circle cx="360" cy="270" r="56" fill="#F4C7A1"/>
+  <path d="M306 258c8-46 50-62 84-50 24 8 34 32 30 56-16-14-36-20-58-18-22 2-40 6-56 12z" fill="#073B65"/>
+  <path d="M268 560c8-115 42-190 92-190s84 75 92 190H268z" fill="url(#scrubs)"/>
+  <path d="M335 370l25 46 25-46" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Stethoscope -->
+  <path d="M325 385c-18 45 8 92 48 92 34 0 54-36 42-76" stroke="#F5B942" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <circle cx="415" cy="402" r="10" fill="#073B65" stroke="#F5B942" stroke-width="4"/>
+  <!-- Elderly Patient -->
+  <circle cx="545" cy="310" r="52" fill="#EBB892"/>
+  <path d="M495 298c6-38 40-54 74-44 20 6 30 24 26 44-18-10-38-14-56-12-16 2-30 6-44 12z" fill="#D5DFE6"/>
+  <path d="M462 560c10-95 40-156 83-156s74 61 83 156H462z" fill="#32A9D9"/>
+  <!-- Supportive Arm / Care Gesture -->
+  <path d="M420 435c36 12 62 12 96-10" stroke="#F4C7A1" stroke-width="24" stroke-linecap="round"/>
+  <!-- Care Badge -->
+  <rect x="130" y="630" width="540" height="96" rx="24" fill="#FFFFFF" stroke="#E2EAF0" stroke-width="2"/>
+  <circle cx="195" cy="678" r="24" fill="#EAF6FC"/>
+  <path d="M195 666v24M183 678h24" stroke="#087EB8" stroke-width="6" stroke-linecap="round"/>
+  <rect x="240" y="660" width="240" height="14" rx="7" fill="#073B65"/>
+  <rect x="240" y="686" width="170" height="10" rx="5" fill="#32A9D9"/>
+</svg>

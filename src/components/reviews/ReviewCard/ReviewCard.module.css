@@ -1,0 +1,62 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+  height: 100%;
+  padding: 1.5rem;
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  box-shadow: 0 6px 20px rgba(7, 59, 101, 0.05);
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--sky-blue);
+  box-shadow: 0 12px 28px rgba(7, 59, 101, 0.09);
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.star {
+  color: var(--yellow-accent);
+  fill: var(--yellow-accent);
+}
+
+.quoteIcon {
+  color: var(--light-blue);
+  fill: var(--light-blue);
+}
+
+.comment {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--dark-text);
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--medical-blue);
+}

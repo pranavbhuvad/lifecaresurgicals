@@ -1,0 +1,20 @@
+:root {
+  --primary-blue: #073B65;
+  --medical-blue: #087EB8;
+  --sky-blue: #32A9D9;
+
+  --light-blue: #EAF6FC;
+  --background: #F5FAFD;
+  --white: #FFFFFF;
+
+  --dark-text: #172F43;
+  --yellow-accent: #F5B942;
+
+  --border-color: #E2EAF0;
+
+  --container-width: 1280px;
+
+  --border-radius: 12px;
+
+  --transition: all 0.3s ease;
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "rev-1",
+    "authorName": "Verified Google Reviewer",
+    "authorRole": "Google Review",
+    "rating": 5,
+    "comment": "Good experience, quality patient care products at reasonable rates.",
+    "createdAt": "2026-01-01"
+  },
+  {
+    "id": "rev-2",
+    "authorName": "Verified Google Reviewer",
+    "authorRole": "Google Review",
+    "rating": 5,
+    "comment": "Discount prices, affordable products.",
+    "createdAt": "2026-01-01"
+  },
+  {
+    "id": "rev-3",
+    "authorName": "Verified Google Reviewer",
+    "authorRole": "Google Review",
+    "rating": 5,
+    "comment": "Quick response and very helpful staff.",
+    "createdAt": "2026-01-01"
+  }
+]

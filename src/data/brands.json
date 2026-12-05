@@ -1,0 +1,106 @@
+[
+  {
+    "id": "brand-vissco",
+    "slug": "vissco",
+    "name": "Vissco",
+    "description": "Orthopedic supports, mobility aids, and rehabilitation products.",
+    "logoUrl": null,
+    "isActive": true
+  },
+  {
+    "id": "brand-tynor",
+    "slug": "tynor",
+    "name": "Tynor",
+    "description": "Orthopedic appliances and fracture aids.",
+    "logoUrl": null,
+    "isActive": true
+  },
+  {
+    "id": "brand-flamingo",
+    "slug": "flamingo",
+    "name": "Flamingo",
+    "description": "Orthopedic supports, compression stockings, and mobility products.",
+    "logoUrl": null,
+    "isActive": true
+  },
+  {
+    "id": "brand-ez-life",
+    "slug": "ez-life",
+    "name": "E-Z Life",
+    "description": "Home healthcare, hot/cold therapy, and diagnostic essentials.",
+    "logoUrl": null,
+    "isActive": true
+  },
+  {
+    "id": "brand-genex",
+    "slug": "genex",
+    "name": "Genex",
+    "description": "Hospital furniture, commodes, and mobility walkers.",
+    "logoUrl": null,
+    "isActive": true
+  },
+  {
+    "id": "brand-easy-care",
+    "slug": "easy-care",
+    "name": "Easy Care",
+    "description": "Patient care, wheelchairs, commodes, and diagnostic equipment.",
+    "logoUrl": null,
+    "isActive": true
+  },
+  {
+    "id": "brand-beurer",
+    "slug": "beurer",
+    "name": "Beurer",
+    "description": "German-engineered pulse oximeters and infrared therapy devices.",
+    "logoUrl": null,
+    "isActive": true
+  },
+  {
+    "id": "brand-rgb",
+    "slug": "rgb",
+    "name": "RGB",
+    "description": "Diagnostic instruments, kinesiology tapes, and physiotherapy accessories.",
+    "logoUrl": null,
+    "isActive": true
+  },
+  {
+    "id": "brand-dr-trust",
+    "slug": "dr-trust",
+    "name": "Dr. Trust",
+    "description": "Digital blood pressure monitors, oximeters, and wellness devices.",
+    "logoUrl": null,
+    "isActive": true
+  },
+  {
+    "id": "brand-hero-ecomed",
+    "slug": "hero-ecomed",
+    "name": "Hero Ecomed",
+    "description": "Wheelchairs, commode chairs, and mobility equipment.",
+    "logoUrl": null,
+    "isActive": true
+  },
+  {
+    "id": "brand-romsons",
+    "slug": "romsons",
+    "name": "Romsons",
+    "description": "Clinical respiratory, hygiene, and hospital consumables.",
+    "logoUrl": null,
+    "isActive": true
+  },
+  {
+    "id": "brand-omron",
+    "slug": "omron",
+    "name": "Omron",
+    "description": "Digital blood pressure monitors and respiratory nebulizers.",
+    "logoUrl": null,
+    "isActive": true
+  },
+  {
+    "id": "brand-krishna-medical",
+    "slug": "krishna-medical",
+    "name": "Krishna Medical",
+    "description": "Hospital disposables, bed pans, and surgical supplies.",
+    "logoUrl": null,
+    "isActive": true
+  }
+]

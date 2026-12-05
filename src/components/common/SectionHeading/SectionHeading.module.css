@@ -1,0 +1,56 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.left {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.center {
+  align-items: center;
+  text-align: center;
+}
+
+.textGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 42rem;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--medical-blue);
+}
+
+.title {
+  font-size: clamp(1.625rem, 2.5vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--primary-blue);
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #4b6275;
+  line-height: 1.6;
+}
+
+.action {
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .left {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}

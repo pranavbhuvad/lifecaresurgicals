@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <defs>
+    <linearGradient id="cbg-adult-hygiene" x1="0" y1="0" x2="400" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAF6FC"/>
+      <stop offset="100%" stop-color="#F5FAFD"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="320" fill="url(#cbg-adult-hygiene)"/>
+  <circle cx="200" cy="160" r="105" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="130" y="95" width="140" height="150" rx="20" fill="#FFFFFF" stroke="#087EB8" stroke-width="8"/><path d="M200 132c-22 24-34 40-34 56a34 34 0 0 0 68 0c0-16-12-32-34-56z" fill="#32A9D9"/>
+</svg>

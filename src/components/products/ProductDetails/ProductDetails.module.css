@@ -1,0 +1,187 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.25rem;
+  align-items: start;
+}
+
+.infoCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1.125rem;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--medical-blue);
+}
+
+.sku {
+  font-size: 0.8125rem;
+  color: #546c80;
+}
+
+.categoryLink {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--medical-blue);
+  background-color: var(--light-blue);
+  padding: 0.2rem 0.625rem;
+  border-radius: 9999px;
+}
+
+.categoryLink:hover {
+  text-decoration: underline;
+}
+
+.title {
+  font-size: clamp(1.5rem, 2.8vw, 2.125rem);
+  font-weight: 800;
+  color: var(--primary-blue);
+  line-height: 1.2;
+}
+
+.priceBlock {
+  display: flex;
+  align-items: baseline;
+  gap: 0.625rem;
+  flex-wrap: wrap;
+}
+
+.price {
+  font-size: 1.625rem;
+  font-weight: 800;
+  color: var(--primary-blue);
+}
+
+.priceEnquiry {
+  font-size: 1.25rem;
+  color: var(--medical-blue);
+}
+
+.mrp {
+  font-size: 1rem;
+  color: #6b7f91;
+  text-decoration: line-through;
+}
+
+.unit {
+  font-size: 0.875rem;
+  color: #546c80;
+}
+
+.rentalBox {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  border-radius: 0.75rem;
+  background-color: var(--light-blue);
+  border: 1px solid var(--border-color);
+  color: var(--primary-blue);
+  font-size: 0.875rem;
+}
+
+.rentalLink {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--medical-blue);
+}
+
+.rentalLink:hover {
+  text-decoration: underline;
+}
+
+.description {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--dark-text);
+}
+
+.controlsRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.addBtn,
+.wishlistBtn {
+  height: 2.75rem;
+  padding: 0 1.375rem;
+  border-radius: 9999px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: var(--transition);
+}
+
+.addBtn {
+  border: none;
+  background-color: var(--primary-blue);
+  color: var(--white);
+}
+
+.addBtn:hover {
+  background-color: var(--medical-blue);
+}
+
+.wishlistBtn {
+  border: 1px solid var(--border-color);
+  background-color: var(--white);
+  color: var(--primary-blue);
+}
+
+.wishlistBtn:hover {
+  border-color: var(--primary-blue);
+  background-color: var(--light-blue);
+}
+
+.wishlisted {
+  color: #dc2626;
+  border-color: #fecaca;
+  background-color: #fef2f2;
+}
+
+.whatsappBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: fit-content;
+  height: 2.875rem;
+  padding: 0 1.5rem;
+  border-radius: 9999px;
+  background-color: #1f9d55;
+  color: var(--white);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.whatsappBtn:hover {
+  background-color: #188346;
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr 1.1fr;
+    gap: 3.5rem;
+  }
+}

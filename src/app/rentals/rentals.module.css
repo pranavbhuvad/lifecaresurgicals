@@ -1,0 +1,116 @@
+.page {
+  padding: 2.25rem 0 4.5rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+  background: linear-gradient(135deg, var(--light-blue) 0%, var(--white) 100%);
+  border: 1px solid var(--border-color);
+  border-radius: 1.25rem;
+}
+
+.heroText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--medical-blue);
+}
+
+.title {
+  font-size: clamp(1.75rem, 3vw, 2.375rem);
+  font-weight: 800;
+  color: var(--primary-blue);
+}
+
+.description {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #4b6275;
+  max-width: 40rem;
+}
+
+.ctaRow {
+  margin-top: 0.25rem;
+}
+
+.infoCards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.infoCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  border-radius: 0.75rem;
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  font-size: 0.875rem;
+}
+
+.infoCard strong {
+  display: block;
+  color: var(--primary-blue);
+  margin-bottom: 0.15rem;
+}
+
+.infoCard p {
+  font-size: 0.8125rem;
+  color: #4b6275;
+}
+
+.infoIcon {
+  color: var(--medical-blue);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.catalogue {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.searchWrap {
+  flex: 1;
+  min-width: 14rem;
+}
+
+.select {
+  height: 2.75rem;
+  padding: 0 1rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border-color);
+  background-color: var(--white);
+  color: var(--primary-blue);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    grid-template-columns: 1.25fr 1fr;
+    align-items: center;
+    padding: 2.5rem;
+  }
+}

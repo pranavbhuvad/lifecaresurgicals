@@ -1,0 +1,45 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border-color);
+  border-radius: 9999px;
+  background-color: var(--white);
+  overflow: hidden;
+  height: 2.75rem;
+}
+
+.btn {
+  width: 2.5rem;
+  height: 100%;
+  border: none;
+  background: transparent;
+  color: var(--primary-blue);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.btn:hover:not(:disabled) {
+  background-color: var(--light-blue);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.input {
+  width: 3rem;
+  height: 100%;
+  border: none;
+  text-align: center;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--primary-blue);
+  background: transparent;
+}
+
+.input:focus {
+  outline: none;
+}
