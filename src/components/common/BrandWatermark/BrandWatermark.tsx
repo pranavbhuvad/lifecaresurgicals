@@ -1,3 +1,4 @@
+import { assetUrl } from "@/lib/constants";
 import styles from "./BrandWatermark.module.css";
 
 export function BrandWatermark() {
@@ -5,7 +6,7 @@ export function BrandWatermark() {
     <div className={styles.watermarkLayer} aria-hidden="true">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="/images/branding/lifecare-logo.png"
+        src={assetUrl("/images/branding/lifecare-logo.png")}
         alt=""
         className={styles.watermarkImage}
       />

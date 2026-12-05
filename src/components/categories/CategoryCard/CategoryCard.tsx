@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { ROUTES } from "@/lib/constants";
+import { assetUrl, ROUTES } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 import type { Category } from "@/types/category";
 import styles from "./CategoryCard.module.css";
@@ -19,7 +19,7 @@ export function CategoryCard({ category, className }: CategoryCardProps) {
       <div className={styles.imageWrap}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={category.imageUrl}
+          src={assetUrl(category.imageUrl)}
           alt={category.name}
           className={styles.image}
           loading="lazy"

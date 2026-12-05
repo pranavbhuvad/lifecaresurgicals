@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { MapPin, Phone, Star, MessageCircle, ExternalLink } from "lucide-react";
-import { BUSINESS_CONTACT, ROUTES } from "@/lib/constants";
+import { assetUrl, BUSINESS_CONTACT, ROUTES } from "@/lib/constants";
 import { whatsappService } from "@/features/whatsapp/whatsapp.service";
 import { cn } from "@/lib/utils";
 import type { Category } from "@/types/category";
@@ -23,7 +23,7 @@ export function Footer({ categories, className }: FooterProps) {
           <Link href={ROUTES.home} className={styles.logoPill}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/branding/lifecare-logo.png"
+              src={assetUrl("/images/branding/lifecare-logo.png")}
               alt="LifeCare Surgicals"
               className={styles.logoImage}
             />

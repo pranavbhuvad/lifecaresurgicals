@@ -1,12 +1,30 @@
 import type { Metadata } from "next";
-import { BUSINESS_CONTACT, CURRENCY_CODE, SITE_NAME, SITE_URL } from "./constants";
+import {
+  BASE_PATH,
+  BUSINESS_CONTACT,
+  CURRENCY_CODE,
+  SITE_NAME,
+  SITE_URL,
+} from "./constants";
 import { isPriceAvailable, paiseToRupees } from "./pricing";
 import type { BreadcrumbItem } from "@/components/common/Breadcrumb/Breadcrumb";
 import type { Product } from "@/types/product";
 
 export function absoluteUrl(path = "/"): string {
+  if (/^https?:\/\//i.test(path)) {
+    return path;
+  }
   const normalized = path.startsWith("/") ? path : `/${path}`;
-  return normalized === "/" ? SITE_URL : `${SITE_URL}${normalized}`;
+  if (normalized === "/") {
+    return SITE_URL;
+  }
+  const stripped =
+    BASE_PATH &&
+    SITE_URL.endsWith(BASE_PATH) &&
+    (normalized === BASE_PATH || normalized.startsWith(`${BASE_PATH}/`))
+      ? normalized.slice(BASE_PATH.length) || "/"
+      : normalized;
+  return stripped === "/" ? SITE_URL : `${SITE_URL}${stripped}`;
 }
 
 export function isPreviewEnvironment(): boolean {

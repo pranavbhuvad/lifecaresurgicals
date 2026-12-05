@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { PackageSearch, Trash2 } from "lucide-react";
 import { ProductQuantity } from "@/components/products/ProductQuantity/ProductQuantity";
-import { ROUTES } from "@/lib/constants";
+import { assetUrl, ROUTES } from "@/lib/constants";
 import { formatCurrencyFromPaise } from "@/lib/formatCurrency";
 import { calculateLineTotalInPaise, isPriceAvailable } from "@/lib/pricing";
 import { cn } from "@/lib/utils";
@@ -35,7 +35,7 @@ export function CartItem({
         {item.imageUrl ? (
           /* eslint-disable-next-line @next/next/no-img-element */
           <img
-            src={item.imageUrl}
+            src={assetUrl(item.imageUrl)}
             alt={item.name}
             className={styles.thumb}
             loading="lazy"

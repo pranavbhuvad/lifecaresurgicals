@@ -1,6 +1,6 @@
 import { ArrowRight, MapPin } from "lucide-react";
 import { Button } from "@/components/common/Button/Button";
-import { ROUTES } from "@/lib/constants";
+import { assetUrl, ROUTES } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 import styles from "./AboutSection.module.css";
 
@@ -16,7 +16,7 @@ export function AboutSection({ className }: AboutSectionProps) {
           <div className={styles.imageWrap}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/about/about-showroom.png"
+              src={assetUrl("/images/about/about-showroom.png")}
               alt="LifeCare Surgicals healthcare and medical supplies showroom in Pune"
               className={styles.image}
               loading="lazy"

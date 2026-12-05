@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/common/Button/Button";
-import { ROUTES } from "@/lib/constants";
+import { assetUrl, ROUTES } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 import styles from "./BulkOrderBanner.module.css";
 
@@ -20,7 +20,13 @@ export function BulkOrderBanner({ className }: BulkOrderBannerProps) {
     <section className={cn(styles.section, className)}>
       <div className="container">
         <div className={styles.banner}>
-          <div className={styles.overlay} aria-hidden="true" />
+          <div
+            className={styles.overlay}
+            style={{
+              backgroundImage: `url("${assetUrl("/images/banners/bulk-supply.png")}")`,
+            }}
+            aria-hidden="true"
+          />
           <div className={styles.content}>
             <span className={styles.eyebrow}>Hospital &amp; Bulk Supply</span>
             <h2 className={styles.title}>

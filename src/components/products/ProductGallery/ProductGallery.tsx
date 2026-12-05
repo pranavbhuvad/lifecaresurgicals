@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { PackageSearch } from "lucide-react";
+import { assetUrl } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 import type { ProductImage } from "@/types/product";
 import styles from "./ProductGallery.module.css";
@@ -30,7 +31,7 @@ export function ProductGallery({
         {activeImage?.url ? (
           /* eslint-disable-next-line @next/next/no-img-element */
           <img
-            src={activeImage.url}
+            src={assetUrl(activeImage.url)}
             alt={activeImage.alt || productName}
             className={styles.mainImage}
           />
@@ -58,7 +59,7 @@ export function ProductGallery({
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={image.url}
+                src={assetUrl(image.url)}
                 alt={image.alt || `${productName} thumbnail ${index + 1}`}
                 className={styles.thumbImage}
               />

@@ -1,4 +1,5 @@
 import { Info, PackageSearch } from "lucide-react";
+import { assetUrl } from "@/lib/constants";
 import { formatCurrencyFromPaise } from "@/lib/formatCurrency";
 import { calculateLineTotalInPaise, isPriceAvailable } from "@/lib/pricing";
 import { cn } from "@/lib/utils";
@@ -37,7 +38,7 @@ export function OrderSummary({
                     {item.imageUrl ? (
                       /* eslint-disable-next-line @next/next/no-img-element */
                       <img
-                        src={item.imageUrl}
+                        src={assetUrl(item.imageUrl)}
                         alt={item.name}
                         className={styles.thumb}
                       />
@@ -75,7 +76,7 @@ export function OrderSummary({
                   {item.imageUrl ? (
                     /* eslint-disable-next-line @next/next/no-img-element */
                     <img
-                      src={item.imageUrl}
+                      src={assetUrl(item.imageUrl)}
                       alt={item.name}
                       className={styles.thumb}
                     />
@@ -113,7 +114,7 @@ export function OrderSummary({
                   {item.imageUrl ? (
                     /* eslint-disable-next-line @next/next/no-img-element */
                     <img
-                      src={item.imageUrl}
+                      src={assetUrl(item.imageUrl)}
                       alt={item.name}
                       className={styles.thumb}
                     />

@@ -5,7 +5,7 @@ import { Button } from "@/components/common/Button/Button";
 import { JsonLd } from "@/components/common/JsonLd/JsonLd";
 import { WhatsAppButton } from "@/components/common/WhatsAppButton/WhatsAppButton";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs/WhyChooseUs";
-import { BUSINESS_CONTACT, ROUTES } from "@/lib/constants";
+import { assetUrl, BUSINESS_CONTACT, ROUTES } from "@/lib/constants";
 import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 import styles from "./about.module.css";
@@ -36,7 +36,7 @@ export default function AboutPage() {
             <div className={styles.mediaWrap}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/about/about-showroom.png"
+                src={assetUrl("/images/about/about-showroom.png")}
                 alt="LifeCare Surgicals store interior in Pune"
                 className={styles.image}
               />

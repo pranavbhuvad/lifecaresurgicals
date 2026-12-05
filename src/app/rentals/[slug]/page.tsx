@@ -13,6 +13,15 @@ import { productsService } from "@/services/products.service";
 import { RentalDetails } from "./RentalDetails";
 import styles from "./rentalDetail.module.css";
 
+export async function generateStaticParams() {
+  const products = await productsService.getRentalProducts();
+  if (products.length === 0) {
+    // Next.js output: "export" requires at least one static param; this renders notFound() without inventing rental data.
+    return [{ slug: "unavailable" }];
+  }
+  return products.map((product) => ({ slug: product.slug }));
+}
+
 export async function generateMetadata({
   params,
 }: {

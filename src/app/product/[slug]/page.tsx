@@ -34,6 +34,11 @@ function buildFactualProductDescription(
   return `${parts.join(" ")}. Available for retail and bulk enquiry from LifeCare Surgicals, Sadashiv Peth, Pune.`;
 }
 
+export async function generateStaticParams() {
+  const products = await productsService.getAll();
+  return products.map((product) => ({ slug: product.slug }));
+}
+
 export async function generateMetadata({
   params,
 }: {

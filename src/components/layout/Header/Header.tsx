@@ -11,7 +11,7 @@ import {
   MessageCircle,
   X,
 } from "lucide-react";
-import { ROUTES } from "@/lib/constants";
+import { assetUrl, ROUTES } from "@/lib/constants";
 import { whatsappService } from "@/features/whatsapp/whatsapp.service";
 import { useCart } from "@/hooks/useCart";
 import { useWishlist } from "@/hooks/useWishlist";
@@ -68,7 +68,7 @@ export function Header({ categories, className }: HeaderProps) {
             <Link href={ROUTES.home} className={styles.logo}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/branding/lifecare-logo.png"
+                src={assetUrl("/images/branding/lifecare-logo.png")}
                 alt="LifeCare Surgicals"
                 className={styles.logoImage}
               />

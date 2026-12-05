@@ -11,7 +11,7 @@ import { WhatsAppButton } from "@/components/common/WhatsAppButton/WhatsAppButto
 import { ProductQuantity } from "@/components/products/ProductQuantity/ProductQuantity";
 import { cartService } from "@/features/cart/cart.service";
 import { useCart } from "@/hooks/useCart";
-import { ROUTES } from "@/lib/constants";
+import { assetUrl, ROUTES } from "@/lib/constants";
 import { formatCurrencyFromPaise } from "@/lib/formatCurrency";
 import { isPriceAvailable } from "@/lib/pricing";
 import styles from "./cart.module.css";
@@ -118,7 +118,7 @@ export function CartClient() {
                       {item.imageUrl ? (
                         /* eslint-disable-next-line @next/next/no-img-element */
                         <img
-                          src={item.imageUrl}
+                          src={assetUrl(item.imageUrl)}
                           alt={item.name}
                           className={styles.rentalThumb}
                         />

@@ -1,3 +1,24 @@
+const rawBasePath = process.env.NEXT_PUBLIC_BASE_PATH?.trim() || "";
+export const BASE_PATH =
+  rawBasePath && rawBasePath !== "/"
+    ? `/${rawBasePath.replace(/^\/+|\/+$/g, "")}`
+    : "";
+
+export function assetUrl(path: string): string {
+  if (!path) return "";
+  if (/^https?:\/\//i.test(path) || path.startsWith("data:")) {
+    return path;
+  }
+  const normalized = path.startsWith("/") ? path : `/${path}`;
+  if (
+    BASE_PATH &&
+    (normalized === BASE_PATH || normalized.startsWith(`${BASE_PATH}/`))
+  ) {
+    return normalized;
+  }
+  return `${BASE_PATH}${normalized}`;
+}
+
 export const SITE_NAME =
   process.env.NEXT_PUBLIC_SITE_NAME || "LifeCare Surgicals";
 

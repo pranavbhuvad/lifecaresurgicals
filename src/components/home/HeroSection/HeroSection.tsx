@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/common/Button/Button";
 import { WhatsAppButton } from "@/components/common/WhatsAppButton/WhatsAppButton";
-import { BUSINESS_CONTACT, ROUTES } from "@/lib/constants";
+import { assetUrl, BUSINESS_CONTACT, ROUTES } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 import styles from "./HeroSection.module.css";
 
@@ -82,7 +82,7 @@ export function HeroSection({ className }: HeroSectionProps) {
           <div className={styles.imageFrame}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/healthcare/homepage-hero.png"
+              src={assetUrl("/images/healthcare/homepage-hero.png")}
               alt="Orthopedic knee brace, back support belt, wrist brace, insoles and a blood pressure monitor"
               className={styles.heroImage}
             />

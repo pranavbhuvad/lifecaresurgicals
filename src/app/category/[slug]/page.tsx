@@ -6,7 +6,7 @@ import { Breadcrumb } from "@/components/common/Breadcrumb/Breadcrumb";
 import { JsonLd } from "@/components/common/JsonLd/JsonLd";
 import { ShopCatalogue } from "@/app/shop/ShopCatalogue";
 import { CATEGORY_SEO_MAP } from "@/lib/category-seo";
-import { ROUTES } from "@/lib/constants";
+import { assetUrl, ROUTES } from "@/lib/constants";
 import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 import { brandsService } from "@/services/brands.service";
 import { categoriesService } from "@/services/categories.service";
@@ -89,7 +89,7 @@ export default async function CategoryPage({
             <div className={styles.heroImageWrap}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={category.imageUrl}
+                src={assetUrl(category.imageUrl)}
                 alt={category.name}
                 className={styles.heroImage}
               />

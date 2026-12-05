@@ -4,6 +4,8 @@ import { absoluteUrl } from "@/lib/seo";
 import { categoriesService } from "@/services/categories.service";
 import { productsService } from "@/services/products.service";
 
+export const dynamic = "force-static";
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [categories, products, rentalProducts] = await Promise.all([
     categoriesService.getAll(),

@@ -5,7 +5,7 @@ import { CalendarClock, Heart, PackageSearch, ShoppingBag } from "lucide-react";
 import { cartService } from "@/features/cart/cart.service";
 import { useCart } from "@/hooks/useCart";
 import { useWishlist } from "@/hooks/useWishlist";
-import { ROUTES } from "@/lib/constants";
+import { assetUrl, ROUTES } from "@/lib/constants";
 import { formatCurrencyFromPaise } from "@/lib/formatCurrency";
 import { isPriceAvailable } from "@/lib/pricing";
 import { cn } from "@/lib/utils";
@@ -63,7 +63,7 @@ export function ProductCard({
           {primaryImage?.url ? (
             /* eslint-disable-next-line @next/next/no-img-element */
             <img
-              src={primaryImage.url}
+              src={assetUrl(primaryImage.url)}
               alt={primaryImage.alt || product.name}
               className={styles.image}
               loading="lazy"
