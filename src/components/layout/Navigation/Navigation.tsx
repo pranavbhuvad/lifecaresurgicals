@@ -26,13 +26,16 @@ const NAV_LINKS = [
 
 export function Navigation({ categories, className }: NavigationProps) {
   const pathname = usePathname();
-  const [dropdownOpen, setDropdownOpen] = useState(false);
+  const [hoverOpen, setHoverOpen] = useState(false);
+  const [clickOpen, setClickOpen] = useState(false);
+  const dropdownOpen = hoverOpen || clickOpen;
   const dropdownRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     function handleKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") {
-        setDropdownOpen(false);
+        setHoverOpen(false);
+        setClickOpen(false);
       }
     }
 
@@ -41,7 +44,8 @@ export function Navigation({ categories, className }: NavigationProps) {
         dropdownRef.current &&
         !dropdownRef.current.contains(event.target as Node)
       ) {
-        setDropdownOpen(false);
+        setHoverOpen(false);
+        setClickOpen(false);
       }
     }
 
@@ -52,6 +56,11 @@ export function Navigation({ categories, className }: NavigationProps) {
       document.removeEventListener("mousedown", handleClickOutside);
     };
   }, []);
+
+  function closeDropdown() {
+    setHoverOpen(false);
+    setClickOpen(false);
+  }
 
   return (
     <nav aria-label="Main navigation" className={cn(styles.nav, className)}>
@@ -71,15 +80,15 @@ export function Navigation({ categories, className }: NavigationProps) {
       <div
         ref={dropdownRef}
         className={styles.dropdownWrapper}
-        onMouseEnter={() => setDropdownOpen(true)}
-        onMouseLeave={() => setDropdownOpen(false)}
+        onMouseEnter={() => setHoverOpen(true)}
+        onMouseLeave={() => setHoverOpen(false)}
       >
         <button
           type="button"
           className={cn(styles.link, styles.dropdownTrigger)}
           aria-expanded={dropdownOpen}
           aria-haspopup="true"
-          onClick={() => setDropdownOpen((prev) => !prev)}
+          onClick={() => setClickOpen((prev) => !prev)}
         >
           <span>Categories</span>
           <ChevronDown
@@ -98,7 +107,7 @@ export function Navigation({ categories, className }: NavigationProps) {
                   href={ROUTES.category(category.slug)}
                   className={styles.megaItem}
                   role="menuitem"
-                  onClick={() => setDropdownOpen(false)}
+                  onClick={closeDropdown}
                 >
                   <span className={styles.megaTitle}>{category.name}</span>
                   <span className={styles.megaDesc}>{category.description}</span>
@@ -109,7 +118,7 @@ export function Navigation({ categories, className }: NavigationProps) {
               <Link
                 href={ROUTES.shop}
                 className={styles.megaAllLink}
-                onClick={() => setDropdownOpen(false)}
+                onClick={closeDropdown}
               >
                 <span>Browse All Products</span>
                 <ArrowRight size={15} aria-hidden="true" />
@@ -117,7 +126,7 @@ export function Navigation({ categories, className }: NavigationProps) {
               <Link
                 href={ROUTES.hospitals}
                 className={styles.megaBulkLink}
-                onClick={() => setDropdownOpen(false)}
+                onClick={closeDropdown}
               >
                 <span>Hospital &amp; Bulk Orders</span>
                 <ArrowRight size={15} aria-hidden="true" />

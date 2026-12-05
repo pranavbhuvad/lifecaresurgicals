@@ -38,3 +38,11 @@
 - **Category & Product SEO:** Added `src/lib/category-seo.ts` with unique category intros and related category links; factual product metadata and parent category links on `/product/[slug]`.
 - **Sitemap & Robots:** Updated `src/app/sitemap.ts` (excluding transactional routes) and `src/app/robots.ts`.
 - **Deployment & SEO Docs:** Created `SEO_LAUNCH_CHECKLIST.md`, `GOOGLE_SEARCH_CONSOLE_SETUP.md`, `SEO_CONTENT_PLAN.md`, `DEPLOYMENT_GUIDE.md`, and `SEO_AUDIT_REPORT.md`.
+
+## Full Project QA & Bug Fixes
+**Status:** Completed & Verified
+
+- Validated all `446` products, `13` brands, `10` categories, and local image assets (`0` data/image integrity issues).
+- Executed full E2E browser QA across `1440×900`, `1366×768`, `768×1024`, `390×844`, and `360×800` viewports.
+- Fixed 2 Medium and 3 Low UI/interaction bugs (checkout review button overflow at `360px`, desktop Categories hover/click toggle conflict, mobile sort pill wrapping, mobile search placeholder clipping, and mobile footer clearance above WhatsApp FAB).
+- Documented full results in `QA_TEST_REPORT.md`.

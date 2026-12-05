@@ -15,7 +15,7 @@ export interface ProductSearchProps {
 export function ProductSearch({
   value,
   onChange,
-  placeholder = "Search by product name, brand, or SKU...",
+  placeholder = "Search products, brands, SKU...",
   label = "Search products",
   className,
 }: ProductSearchProps) {

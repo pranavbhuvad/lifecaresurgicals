@@ -9,6 +9,18 @@
   transition: var(--transition);
   white-space: nowrap;
   text-decoration: none;
+  max-width: 100%;
+}
+
+@media (max-width: 480px) {
+  .button {
+    white-space: normal;
+    text-align: center;
+    height: auto;
+    min-height: 2.75rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
 }
 
 .button:focus-visible {
